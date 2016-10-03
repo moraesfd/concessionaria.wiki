@@ -67,3 +67,7 @@ Em hipótese alguma desenvolva em cima da mesma região do projeto que outro des
 ##Testes
 
 É altamente recomendado que testes sejam realizados após o desenvolvimento de uma funcionalidade. Podem paracer de pouco ajuda em alguns casos, mas estes testes garantem uma confiabilidade maior no produto gerado. Para isso, basta dar um "run" com o JUnit e em caso positivo você será notificado com a cor verde, indicando que os teste foram concluídos com sucesso; Em casos de falha você será notificado com a cor vermelha. Já há algumas classes de testes implementadas, mas pode ser que novas classes necessitem ser implementadas.
+
+##Código
+
+Procure comentar o código nas partes importantes, dar nomes claros aos métodos, variáveis, classes, etc. E também manter o padrão e a estrutura contida nos outros arquivos de código, pois isso facilita o entedimento por outros integrantes do projeto como a entrada de novos membros.
