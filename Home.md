@@ -38,7 +38,7 @@ https://www.gitkraken.com/
 Para clonar o projeto você pode utilizar a linha de comando:
 
 ```
-$ git clone https://trabalhoes@bitbucket.org/trabalhoes/concessionaria.git/
+$ git clone https://github.com/moraesfd/concessionaria.git
 ```
 
 Ou a função "Pull" no GitKraken
@@ -48,7 +48,7 @@ Ou a função "Pull" no GitKraken
 Para realizar a operação que sincroniza o repositório remoto com o seu repositório local, você pode utilizar a função "Push" no gitKraken.
 
 ```
-$ git remote add git clone https://trabalhoes@bitbucket.org/trabalhoes/concessionaria.git/
+$ git remote add git clone https://github.com/moraesfd/concessionaria.git
 ```
 
 ## Jenkins
